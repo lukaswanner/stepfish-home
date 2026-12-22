@@ -2,63 +2,143 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Step-Fish</title>
-    <!-- Tailwind CSS via CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="animation.js" defer></script>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Step Fish – turn your steps into an aquarium</title>
+    <meta name="description" content="Step Fish is a free step tracker for iPhone. Your daily steps earn fish food, and fish food brings new creatures into your pixel aquarium.">
+    <meta property="og:title" content="Step Fish – turn your steps into an aquarium">
+    <meta property="og:description" content="Step Fish is a free step tracker for iPhone. Your daily steps earn fish food, and fish food brings new creatures into your pixel aquarium.">
+    <meta property="og:image" content="https://lukaswanner.github.io/stepfish-home/img/icon.png">
+    <meta name="theme-color" content="#a3bfe8">
+    <link rel="icon" href="img/icon.png">
+    <link rel="apple-touch-icon" href="img/icon.png">
     <link rel="stylesheet" href="style.css">
 </head>
 
-<header class="p-4 w-full">
-    <ul class="list-none flex flex-row gap-8 pr-8">
-        <li class="mr-auto">
-            <a href="index.html" class="font-bold text-xl">StepFish</a>
-        </li>
-        <li>
-            <a href="index.html" class="font-bold text-xl uppercase">home</a>
-        </li>
-        <li>
-            <a href="overview.html" class="font-bold text-xl uppercase">overview</a>
-        </li>
-        <li>
-            <a href="privacy.html" class="font-bold text-xl uppercase">privacy</a>
-        </li>
-        <li>
-            <a href="support.html" class="font-bold text-xl uppercase">support</a>
-        </li>
-    </ul>
-</header>
-
 <body>
-    <main class="p-6 flex-grow">
-        <div class="flex flex-col min-h-[70vh] pb-8 w-full tracking-widest justify-center align-middle">
-            <div class="relative flex flex-col flex-grow justify-center w-1/2 self-center">
-                <h1 class="text-9xl font-extrabold">
-                    Step
-                </h1>
-                <img class="title-fish" src="fish/koi-big.png" alt="koi fish">
-                <h1 class="text-9xl font-extrabold self-end">
-                    Up
-                </h1>
+    <div class="sky">
+    <header class="top">
+        <a class="brand" href="index.html"><img src="img/icon.png" alt="" width="40" height="40">Step Fish</a>
+        <a href="index.html#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+    </header>
+    </div>
+    <div class="line"></div>
+    <main>
+    <section class="tank">
+        <div class="swim koi flip" style="top:5%;--t:34s;--d:-14s;--s:1.6;--rest:44vw"><i style="background-image:url(img/koi.png)"></i></div>
+        <div class="swim whale back" style="top:15%;--t:60s;--d:-38s;--s:2.6;--rest:8vw"><i style="background-image:url(img/whale.png)"></i></div>
+        <div class="swim jelly back" style="top:9%;--t:75s;--d:-50s;--s:1.5;--rest:60vw"><i style="background-image:url(img/jelly.png)"></i></div>
+        <div class="swim turtle back" style="top:68%;--t:52s;--d:-22s;--s:1.8;--rest:48vw"><i style="background-image:url(img/turtle.png)"></i></div>
+        <div class="swim tetra flip" style="top:76%;--t:26s;--d:-14s;--s:1.3;--rest:30vw"><i style="background-image:url(img/tetra.png)"></i></div>
+        <div class="swim clown back" style="top:79%;--t:30s;--d:-19s;--s:1.4;--rest:56vw"><i style="background-image:url(img/clown.png)"></i></div>
+        <div class="swim axolotl flip" style="top:81%;--t:46s;--d:-9s;--s:1.4;--rest:22vw"><i style="background-image:url(img/axolotl.png)"></i></div>
+        <img class="plant" src="img/algae.png" alt="" width="146" height="160" style="left:2%">
+        <img class="plant" src="img/algae.png" alt="" width="178" height="195" style="right:3%">
+        <div class="in">
+            <div>
+                <h1>Walk. Collect. Dive in.</h1>
+                <p class="lead">Step Fish turns your daily steps into a living pixel aquarium. Reach your goal, earn fish food and find out who moves in next.</p>
+                <a class="button" href="https://apps.apple.com/app/step-fish-step-tracker/id6749242253">Get it on the App Store</a>
+                <p class="note">Free for iPhone. No ads and no tracking.</p>
+            </div>
+            <img class="phone" src="img/screen-aquarium.webp" width="620" height="1347" alt="The aquarium in the app with 7,482 of 3,000 steps, two fish, corals and a castle">
+        </div>
+        <div class="bed"></div>
+    </section>
+
+    <section class="band how" id="features">
+        <div class="in">
+            <h2>From steps to fish</h2>
+            <div class="steps">
+                <div>
+                    <div class="crop"><img src="img/screen-daily.webp" width="620" height="1347" loading="lazy" alt="Daily progress with a goal ring and a path of rewards"></div>
+                    <h3>Walk to your goal</h3>
+                    <p>Set a daily goal that suits you. Step Fish reads your steps from Apple Health and pays out fish food at every milestone.</p>
+                </div>
+                <div>
+                    <div class="crop"><img src="img/screen-pack.webp" width="620" height="1347" loading="lazy" alt="Choosing one of several packs"></div>
+                    <h3>Pick a pack</h3>
+                    <p>Spend fish food on packs. Each one holds a new friend, from an everyday goldfish to a mythic sea creature.</p>
+                </div>
+                <div>
+                    <div class="crop"><img src="img/screen-customize.webp" width="620" height="1347" loading="lazy" alt="Settings, backgrounds and accessories for the aquarium"></div>
+                    <h3>Make it yours</h3>
+                    <p>Choose a backdrop, place corals, a castle or a shipwreck, and let the light follow the time of day.</p>
+                </div>
             </div>
         </div>
-        <div class="w-full">
-            <p class="text-center font-bold text-4xl tracking-wider">
-                Earn Little Friends
-            </p>
-        </div>
-        <div class="min-h-[100vh] relative">
-            <img class="fish" id="koi" src="fish/koi-big.png" alt="koi fish">
-            <img class="fish" id="tropical" src="fish/tropical-big.png" alt="tropical fish">
-            <img class="fish" id="fish" src="fish/fish-big.png" alt="fish">
-        </div>
-    </main>
+    </section>
 
-    <footer class="mt-auto p-4 text-center">
-        <p class="text-sm text-gray-500">&copy; 2025 - Step Fish</p>
+    <section class="band dex">
+        <div class="in">
+            <h2>84 creatures to discover</h2>
+            <p class="lead">Your Fish Dex keeps track of everyone you have met. Got a duplicate? Release it for fish food, or fuse five into something rarer.</p>
+            <dl aria-label="All creatures by rarity">
+                <div><dt>Common</dt><dd class="row"><i style="--x:0;--y:0"></i><i style="--x:1;--y:0"></i><i style="--x:2;--y:0"></i><i style="--x:3;--y:0"></i><i style="--x:4;--y:0"></i><i style="--x:5;--y:0"></i><i style="--x:6;--y:0"></i><i style="--x:7;--y:0"></i><i style="--x:8;--y:0"></i><i style="--x:9;--y:0"></i><i style="--x:10;--y:0"></i><i style="--x:11;--y:0"></i><i style="--x:12;--y:0"></i><i style="--x:13;--y:0"></i></dd></div>
+                <div><dt>Uncommon</dt><dd class="row"><i style="--x:0;--y:1"></i><i style="--x:1;--y:1"></i><i style="--x:2;--y:1"></i><i style="--x:3;--y:1"></i><i style="--x:4;--y:1"></i><i style="--x:5;--y:1"></i><i style="--x:6;--y:1"></i><i style="--x:7;--y:1"></i><i style="--x:8;--y:1"></i><i style="--x:9;--y:1"></i><i style="--x:10;--y:1"></i><i style="--x:11;--y:1"></i><i style="--x:12;--y:1"></i><i style="--x:13;--y:1"></i></dd></div>
+                <div><dt>Rare</dt><dd class="row"><i style="--x:0;--y:2"></i><i style="--x:1;--y:2"></i><i style="--x:2;--y:2"></i><i style="--x:3;--y:2"></i><i style="--x:4;--y:2"></i><i style="--x:5;--y:2"></i><i style="--x:6;--y:2"></i><i style="--x:7;--y:2"></i><i style="--x:8;--y:2"></i><i style="--x:9;--y:2"></i><i style="--x:10;--y:2"></i><i style="--x:11;--y:2"></i><i style="--x:12;--y:2"></i><i style="--x:13;--y:2"></i></dd></div>
+                <div><dt>Epic</dt><dd class="row"><i style="--x:0;--y:3"></i><i style="--x:1;--y:3"></i><i style="--x:2;--y:3"></i><i style="--x:3;--y:3"></i><i style="--x:4;--y:3"></i><i style="--x:5;--y:3"></i><i style="--x:6;--y:3"></i><i style="--x:7;--y:3"></i><i style="--x:8;--y:3"></i><i style="--x:9;--y:3"></i><i style="--x:10;--y:3"></i><i style="--x:11;--y:3"></i><i style="--x:12;--y:3"></i><i style="--x:13;--y:3"></i></dd></div>
+                <div><dt>Legendary</dt><dd class="row"><i style="--x:0;--y:4"></i><i style="--x:1;--y:4"></i><i style="--x:2;--y:4"></i><i style="--x:3;--y:4"></i><i style="--x:4;--y:4"></i><i style="--x:5;--y:4"></i><i style="--x:6;--y:4"></i><i style="--x:7;--y:4"></i><i style="--x:8;--y:4"></i><i style="--x:9;--y:4"></i><i style="--x:10;--y:4"></i><i style="--x:11;--y:4"></i><i style="--x:12;--y:4"></i><i style="--x:13;--y:4"></i></dd></div>
+                <div><dt>Mythic</dt><dd class="row"><i style="--x:0;--y:5"></i><i style="--x:1;--y:5"></i><i style="--x:2;--y:5"></i><i style="--x:3;--y:5"></i><i style="--x:4;--y:5"></i><i style="--x:5;--y:5"></i><i style="--x:6;--y:5"></i><i style="--x:7;--y:5"></i><i style="--x:8;--y:5"></i><i style="--x:9;--y:5"></i><i style="--x:10;--y:5"></i><i style="--x:11;--y:5"></i><i style="--x:12;--y:5"></i><i style="--x:13;--y:5"></i></dd></div>
+            </dl>
+        </div>
+    </section>
+
+    <section class="band social">
+        <div class="in">
+            <h2>Better with company</h2>
+            <div class="cards">
+                <div>
+                    <div class="crop"><img src="img/screen-friends.webp" width="620" height="1347" loading="lazy" alt="Friends list with a friend code"></div>
+                    <h3>Visit friends</h3>
+                    <p>Swap friend codes, look around each other’s aquariums and feed their fish once a day. You both get a bonus.</p>
+                </div>
+                <div>
+                    <div class="crop"><img src="img/screen-quests.webp" width="620" height="1347" loading="lazy" alt="Three daily quests with rewards"></div>
+                    <h3>Daily quests</h3>
+                    <p>Three small goals every day, each with extra fish food.</p>
+                </div>
+                <div>
+                    <div class="crop"><img src="img/screen-reveal.webp" width="620" height="1347" loading="lazy" alt="A newly discovered neon tetra"></div>
+                    <h3>Trade fish</h3>
+                    <p>Share a trade code and swap one of your fish for one of theirs. Nothing changes hands until you both agree.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="band next">
+        <div class="in">
+            <h2>Coming in version 3.0</h2>
+            <ul>
+                <li><h3>Focus mode</h3><p>Set a timer, put the phone down and let the camera follow one of your fish. Finished sessions earn fish food.</p></li>
+                <li><h3>Fairer streaks</h3><p>Streaks count the days you really walked, and one day off per week no longer breaks them.</p></li>
+                <li><h3>A livelier sea</h3><p>Small fish gather in schools and flee from sharks. Every fish grows with your steps.</p></li>
+                <li><h3>Weekly goal with friends</h3><p>If you like, walk towards a weekly goal together with friends who also take part.</p></li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="band data">
+        <div class="in">
+            <h2>Careful with your data</h2>
+            <div>
+                <p>Step Fish only reads your steps and never writes to Apple Health. Your step totals are stored in Frankfurt, Germany, so that rewards can be paid out. There are no ads, no analytics tools and no location access. You can play without giving us an email address and delete your account in the app at any time.</p>
+                <p><a href="privacy.html">Read the privacy policy</a></p>
+            </div>
+        </div>
+    </section>
+    </main>
+    <footer>
+        <div class="in">
+            <span>&copy; 2026 Step Fish</span>
+            <a href="privacy.html">Privacy policy</a>
+            <a href="datenschutz.html" lang="de">Datenschutz</a>
+            <a href="impressum.html" lang="de">Impressum</a>
+            <a href="support.html">Support</a>
+        </div>
     </footer>
 </body>
 
