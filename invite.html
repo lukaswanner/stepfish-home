@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- Opened from an invitation in the app. The friend code stays behind the #,
+     so it is not sent to the server. -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Step Fish – invitation</title>
+    <meta name="description" content="A friend invites you to visit their aquarium in Step Fish.">
+    <meta property="og:title" content="Visit my aquarium in Step Fish">
+    <meta property="og:description" content="Your steps earn fish food, and fish food brings new creatures into your aquarium.">
+    <meta property="og:image" content="https://lukaswanner.github.io/stepfish-home/img/icon.png">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#a3bfe8">
+    <link rel="icon" href="img/icon.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .invite { max-width: 30rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; text-align: center; }
+        .invite > img { display: block; margin: 0 auto 1rem; }
+        .invite ol { text-align: left; }
+        .invite .code { font-size: 2.2rem; letter-spacing: .12em; margin: .5rem 0 1.5rem; user-select: all; }
+        .invite .button { display: inline-block; margin: .4rem; }
+        [hidden] { display: none !important; }
+    </style>
+</head>
+
+<body>
+    <main class="invite">
+        <img src="img/icon.png" alt="" width="96" height="96">
+        <h1 data-text="title">Visit my aquarium</h1>
+        <div id="invited" hidden>
+            <p data-text="code">Friend code</p>
+            <p class="code" id="code"></p>
+            <p><a class="button" id="open" data-text="open">Open in Step Fish</a></p>
+            <ol>
+                <li data-text="step1">Install Step Fish if you do not have it yet.</li>
+                <li data-text="step2">Come back to this page and tap “Open in Step Fish”. Or enter the code in the app under Friends.</li>
+            </ol>
+        </div>
+        <p id="missing" data-text="missing">This link does not contain a valid friend code.</p>
+        <p><a class="button" href="https://apps.apple.com/app/id6749242253" data-text="store">Get it on the App Store</a></p>
+    </main>
+    <script>
+        const texts = {
+            de: {
+                title: 'Besuch mein Aquarium', code: 'Freundescode', open: 'In Step Fish öffnen',
+                step1: 'Installiere Step Fish, falls du es noch nicht hast.',
+                step2: 'Komm auf diese Seite zurück und tippe auf „In Step Fish öffnen“. Oder gib den Code in der App unter „Freunde“ ein.',
+                missing: 'Dieser Link enthält keinen gültigen Freundescode.', store: 'Im App Store laden',
+            },
+            es: {
+                title: 'Visita mi acuario', code: 'Código de amigo', open: 'Abrir en Step Fish',
+                step1: 'Instala Step Fish si aún no lo tienes.',
+                step2: 'Vuelve a esta página y toca «Abrir en Step Fish». O introduce el código en la app, en «Amigos».',
+                missing: 'Este enlace no contiene un código de amigo válido.', store: 'Descargar en el App Store',
+            },
+        };
+        const language = navigator.language.slice(0, 2);
+        if (texts[language]) {
+            document.documentElement.lang = language;
+            for (const element of document.querySelectorAll('[data-text]')) {
+                element.textContent = texts[language][element.dataset.text];
+            }
+        }
+        function show() {
+            const code = location.hash.slice(1).replace(/-/g, '').toUpperCase();
+            const valid = /^[A-HJ-NP-Z2-9]{8}$/.test(code);
+            document.getElementById('invited').hidden = !valid;
+            document.getElementById('missing').hidden = valid;
+            if (!valid) return;
+            document.getElementById('code').textContent = code.slice(0, 4) + '-' + code.slice(4);
+            document.getElementById('open').href = 'stepfish://friend/' + code;
+        }
+        addEventListener('hashchange', show);
+        show();
+    </script>
+</body>
+
+</html>
